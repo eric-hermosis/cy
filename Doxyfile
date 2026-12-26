@@ -1,0 +1,21 @@
+PROJECT_NAME           = Cy
+PROJECT_BRIEF          = "Language design and verification"
+OUTPUT_DIRECTORY       = build/docs
+# Process README first so its section links take precedence over matching page titles.
+INPUT                  = README.md docs
+FILE_PATTERNS          = *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = docs/README.md
+MARKDOWN_ID_STYLE      = GITHUB
+FILTER_PATTERNS        = "*.md=python3 docs/doxygen_filter.py"
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES
+WARN_AS_ERROR          = FAIL_ON_WARNINGS
+
+# Doxygen Awesome
+GENERATE_TREEVIEW      = YES
+DISABLE_INDEX          = NO
+FULL_SIDEBAR           = NO
+HTML_COLORSTYLE        = LIGHT
+HTML_EXTRA_STYLESHEET  = docs/theme/doxygen-awesome.css
